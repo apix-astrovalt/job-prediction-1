@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>India Job Demand Predictor - Rule-Based (No ML) </title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Rule-Based Job Demand Predictor</h1>
+    <p>Across India using Aadhaar Demographics p>
+    <p>• Team ID: UIDAI_11891</p>
+  </header>
+
+  <div id="search">
+    <h2>Enter any Indian PIN Code</h2>
+    <p style="color:#555; text-align:center;">(e.g., 741101 for Krishnanagar/Nadia, 110001 for Delhi, 400001 for Mumbai)</p>
+    <input type="text" id="pincode" placeholder="Enter 6-digit PIN Code..." maxlength="6">
+    <button onclick="predictJobDemand()">Get Prediction</button>
+  </div>
+
+  <div id="result">
+    <h2>Job Demand Prediction for District: <span id="districtName"></span></h2>
+    
+    <p>Current Job Demand Index (Now): <span class="index-value" id="currentIndex"></span> 
+      <span id="currentClass"></span></p>
+    
+    <p>Projected Job Demand Index (5–10 years ahead): <span class="index-value" id="futureIndex"></span> 
+      <span id="futureClass"></span></p>
+
+    <h3>Age Group Distribution (Current)</h3>
+    <canvas id="ageChart"></canvas>
+
+    <p style="font-size:0.9em; color:#555; margin-top:20px;">
+      Note: Data is approximate based on Census projections + Aadhaar enrolment trends. Higher index = greater workforce pressure/job need.
+    </p>
+  </div>
+
+  <footer>
+    make by Team UIDAI_11891 | Data Source: Aadhaar Demographics & Census Projections
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
